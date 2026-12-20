@@ -1,1 +1,1 @@
-{"run":"50568338400","url":"","port":"","health":"","restarts":0,"up":20718,"ts":1797753027,"status":"running","err":"Traceback (most recent call last):","next":"aivane/assets-605aa4c5","next_ts":1797753027}
+{"run":"50568338400","url":"","port":"","health":"","restarts":0,"up":21004,"ts":1797753313,"status":"stopped","err":"Traceback (most recent call last):","next":"aivane/assets-605aa4c5","next_ts":1797753027}
